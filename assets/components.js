@@ -15,7 +15,7 @@ const footer=`
  <p class="footer__about">ผู้จัดจำหน่ายอุปกรณ์ไฟฟ้าโรงงานอุตสาหกรรม ระบบควบคุมอัตโนมัติ และอุปกรณ์ไฟฟ้าโครงการ</p></div>
  <div><h4>เมนูหลัก</h4><ul>${NAV.map(([h,t])=>`<li><a href="${h}">${t}</a></li>`).join("")}</ul></div>
  <div><h4>หมวดหมู่สินค้า</h4><ul><li>อุปกรณ์ป้องกันและตัดตอนไฟฟ้า</li><li>ตู้ควบคุมไฟฟ้าและสวิตช์บอร์ด</li><li>ระบบอัตโนมัติและควบคุมมอเตอร์</li><li>สายไฟฟ้าและรางเดินสาย</li><li>ระบบส่องสว่างอุตสาหกรรม</li></ul></div>
- <div><h4>ข้อมูลติดต่อบริษัท</h4><ul><li>989/25 ต.ท้ายบ้านใหม่ อ.เมืองสมุทรปราการ จ.สมุทรปราการ 10280</li><li><a href="tel:0815679559">0815679559</a></li><li><a href="mailto:poonsawat.supply@hotmail.com">poonsawat.supply@hotmail.com</a></li><li>LINE OA: @company-electric</li></ul></div>
+ <div><h4>ข้อมูลติดต่อบริษัท</h4><ul><li>989/25 ต.ท้ายบ้านใหม่ อ.เมืองสมุทรปราการ จ.สมุทรปราการ 10280</li><li><a href="tel:0815679559">0815679559</a></li><li><a href="mailto:poonsawat.supply@gmail.com">poonsawat.supply@gmail.com</a></li><li>LINE OA: @company-electric</li></ul></div>
 </div>
 <div class="footer__copy"><div class="container"><span>© 2026 หจก.พูนสวัสดิ์ซัพพลาย — สงวนลิขสิทธิ์</span><span>สั่งซื้อและสอบถามราคาผ่าน LINE Official Account เท่านั้น</span></div></div></footer>`;
 document.getElementById("site-header").innerHTML=header;
